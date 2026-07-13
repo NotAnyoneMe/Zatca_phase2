@@ -1,0 +1,27 @@
+# ZATCA E-Invoicing API — Dependencies
+# =====================================
+# Core framework / الإطار الأساسي
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+
+# Data validation & settings / التحقق من البيانات والإعدادات
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+
+# Database / قاعدة البيانات
+sqlalchemy>=2.0.28
+
+# Cryptography / التشفير
+cryptography>=42.0.5
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# XML processing / معالجة XML
+lxml>=5.1.0
+
+# HTTP client / عميل HTTP
+requests>=2.31.0
+
+# Additional utilities / أدوات إضافية
+python-multipart>=0.0.9      # for file uploads in FastAPI
+httpx>=0.27.0                # async HTTP client alternative
